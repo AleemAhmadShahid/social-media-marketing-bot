@@ -8,19 +8,7 @@ A bot that turns marketing emails into short vertical video reels. A person appr
 
 ## How it works
 
-```mermaid
-flowchart TD
-    A[Marketing email] --> B[AI agent writes the video]
-    B --> C[Remotion renders it with a text-to-speech voice]
-    C --> D{Automatic quality check}
-    D -- Fails --> X[Not used]
-    D -- Passes --> E[Approval page in React]
-    E -- Rejected --> X
-    E -- Approved --> F[Queue with a posting schedule]
-    F --> G[Meta Graph API]
-    G --> H[Instagram]
-    G --> I[Facebook]
-```
+![Flow from a marketing email to a reel on Instagram and Facebook, with a quality check and a person's approval in between](images/how-it-works.svg)
 
 1. **Email in.** Marketing emails are added to a queue. Adding the same email file twice does not create a second reel.
 2. **Reel built.** An AI agent turns the email into a vertical video made with Remotion, with a text-to-speech voice.

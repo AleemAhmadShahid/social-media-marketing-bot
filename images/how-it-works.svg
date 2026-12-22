@@ -1,0 +1,19 @@
+<svg width="880" height="330" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-label="Flow: marketing email, AI agent, video render, quality check, approval by a person, posting schedule, Meta Graph API, then Instagram and Facebook">
+<rect width="880" height="330" rx="16" fill="#f8f8fc"/><g font-family="system-ui,-apple-system,Segoe UI,sans-serif" text-anchor="middle">
+<rect x="20" y="30" width="189" height="92" rx="12" fill="#ffe0cc"/><text x="114.5" y="71" font-size="16" font-weight="600" fill="#5c2a12">1. Marketing email</text><text x="114.5" y="94" font-size="13" fill="#5c2a12">added to a queue</text>
+<rect x="237" y="30" width="189" height="92" rx="12" fill="#ddd6fb"/><text x="331.5" y="71" font-size="16" font-weight="600" fill="#33206e">2. AI agent</text><text x="331.5" y="94" font-size="13" fill="#33206e">writes the video</text>
+<rect x="454" y="30" width="189" height="92" rx="12" fill="#ddd6fb"/><text x="548.5" y="71" font-size="16" font-weight="600" fill="#33206e">3. Video render</text><text x="548.5" y="94" font-size="13" fill="#33206e">Remotion + voice</text>
+<rect x="671" y="30" width="189" height="92" rx="12" fill="#cdebd6"/><text x="765.5" y="71" font-size="16" font-weight="600" fill="#12452a">4. Quality check</text><text x="765.5" y="94" font-size="13" fill="#12452a">a failed video stops here</text>
+<rect x="671" y="208" width="189" height="92" rx="12" fill="#cdebd6"/><text x="765.5" y="249" font-size="16" font-weight="600" fill="#12452a">5. Approval page</text><text x="765.5" y="272" font-size="13" fill="#12452a">a person says yes or no</text>
+<rect x="454" y="208" width="189" height="92" rx="12" fill="#ffe0cc"/><text x="548.5" y="249" font-size="16" font-weight="600" fill="#5c2a12">6. Schedule</text><text x="548.5" y="272" font-size="13" fill="#5c2a12">one reel at a time</text>
+<rect x="237" y="208" width="189" height="92" rx="12" fill="#ffe0cc"/><text x="331.5" y="249" font-size="16" font-weight="600" fill="#5c2a12">7. Meta Graph API</text><text x="331.5" y="272" font-size="13" fill="#5c2a12">posts the reel</text>
+<rect x="20" y="208" width="189" height="92" rx="12" fill="#ffe0cc"/><text x="114.5" y="249" font-size="16" font-weight="600" fill="#5c2a12">8. Live</text><text x="114.5" y="272" font-size="13" fill="#5c2a12">Instagram, Facebook</text>
+</g>
+<g fill="none" stroke="#6b6880" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round">
+<path d="M214 76.0H232M226 70.0L232 76.0L226 82.0"/>
+<path d="M232 254.0H214M220 248.0L214 254.0L220 260.0"/>
+<path d="M431 76.0H449M443 70.0L449 76.0L443 82.0"/>
+<path d="M449 254.0H431M437 248.0L431 254.0L437 260.0"/>
+<path d="M648 76.0H666M660 70.0L666 76.0L660 82.0"/>
+<path d="M666 254.0H648M654 248.0L648 254.0L654 260.0"/>
+<path d="M765.5 129V201M759.5 195L765.5 201L771.5 195"/></g></svg>
