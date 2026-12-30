@@ -1,8 +1,10 @@
-# Social Media Marketing Bot
+# AI Social Media Marketing Bot
 
 ![An email becomes a vertical video, which is then posted to social media](images/overview.svg)
 
-A bot that turns marketing emails into short vertical video reels. A person approves each reel, and the bot then posts it to Instagram and Facebook on a schedule.
+A Claude-powered bot that turns marketing emails into short vertical video reels. A person approves each reel, and the bot then posts it to Instagram and Facebook on a schedule.
+
+The video pipeline has produced 60+ finished reels that passed its automated quality checks.
 
 > **Where is the code?** I built this for a company, so the source code is private. This page explains how the bot works and what I built.
 
@@ -11,7 +13,7 @@ A bot that turns marketing emails into short vertical video reels. A person appr
 ![Flow from a marketing email to a reel on Instagram and Facebook, with a quality check and a person's approval in between](images/how-it-works.svg)
 
 1. **Email in.** Marketing emails are added to a queue. Adding the same email file twice does not create a second reel.
-2. **Reel built.** An AI agent turns the email into a vertical video made with Remotion, with a text-to-speech voice.
+2. **Reel built.** An AI agent, powered by Claude, turns the email into a vertical video made with Remotion, with an AI text-to-speech voice.
 3. **Quality check.** The bot only accepts a video that passes an automatic check.
 4. **Approval.** A person watches the reel on a React page and approves or rejects it.
 5. **Posting.** Approved reels go out one at a time, at a set interval, through the official Meta Graph API.
@@ -26,6 +28,7 @@ A bot that turns marketing emails into short vertical video reels. A person appr
 
 | Part | Technology |
 | --- | --- |
+| AI agent | Claude |
 | Language | TypeScript |
 | Video | Remotion, text-to-speech |
 | Approval page | React |
